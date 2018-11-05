@@ -1,4 +1,4 @@
-###**Aplicativo em ionic**
+### **Aplicativo em ionic**
 ***
 Projeto feito com o objetivo para o exercício avaliativo da Faculdade PUC Minas.
 Matéria Tópicos Especiais em Sistemas de Informação: Aplicações Híbridas (EAD). (2/semestre de 2018)
